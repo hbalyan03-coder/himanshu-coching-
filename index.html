@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Himanshu Coaching Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f8fafc; color:#222; }
+    header { background:#0d6efd; color:#fff; padding:20px; text-align:center; }
+    header h1 { margin:0; }
+    .container { width:90%; max-width:1100px; margin:auto; padding:40px 0; }
+
+    .hero { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; }
+    .hero img { width:100%; border-radius:16px; }
+    .hero h2 { font-size:36px; margin-bottom:10px; }
+    .hero p { font-size:18px; margin-bottom:20px; }
+    .btn { display:inline-block; padding:12px 22px; background:#0d6efd; color:#fff; border-radius:8px; text-decoration:none; margin-right:10px; }
+
+    .section-title { text-align:center; margin-bottom:30px; }
+    .section-title h2 { font-size:32px; margin:0; }
+
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+    .card { background:#fff; border-radius:16px; padding:20px; box-shadow:0 10px 20px rgba(0,0,0,0.08); text-align:center; }
+    .card img { width:100%; border-radius:12px; height:160px; object-fit:cover; }
+    .card h3 { margin:15px 0 10px; }
+    .card p { font-size:14px; }
+
+    .hidden { display:none; margin-top:10px; font-size:14px; }
+
+    footer { background:#111827; color:#fff; padding:30px; text-align:center; }
+
+    @media(max-width:768px) {
+      .hero { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Himanshu Coaching Center</h1>
+  <p>Hindu College Area | Call / WhatsApp: 7015084928</p>
+</header>
+
+<section class="container hero">
+  <div>
+    <h2>Best Coaching for 8th, 10th, PCM & PCB</h2>
+    <p>Trusted by hundreds of students for board and competitive exam preparation.</p>
+    <a href="tel:7015084928" class="btn">Call Now</a>
+    <a href="https://wa.me/917015084928" class="btn">WhatsApp</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="Coaching">
+</section>
+
+<section class="container">
+  <div class="section-title"><h2>Courses Offered</h2></div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837">
+      <h3>Class 8th</h3>
+      <p>Strong foundation in Maths & Science.</p>
+      <a class="btn" onclick="toggle('c1')">Learn More</a>
+      <div id="c1" class="hidden">Duration: 1 Year | Weekly Tests | Doubt Sessions</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b">
+      <h3>Class 10th</h3>
+      <p>Board-focused preparation.</p>
+      <a class="btn" onclick="toggle('c2')">Learn More</a>
+      <div id="c2" class="hidden">Duration: 1 Year | Sample Papers | Full Syllabus Coverage</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1554475901-4538ddfbccc2">
+      <h3>PCM</h3>
+      <p>Physics, Chemistry & Maths.</p>
+      <a class="btn" onclick="toggle('c3')">Learn More</a>
+      <div id="c3" class="hidden">For Class 11-12 | Competitive Focus | Weekly Mock Tests</div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7">
+      <h3>PCB</h3>
+      <p>Physics, Chemistry & Biology.</p>
+      <a class="btn" onclick="toggle('c4')">Learn More</a>
+      <div id="c4" class="hidden">For Class 11-12 | NEET Foundation | Regular Tests</div>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-title"><h2>Our Toppers</h2></div>
+  <div class="grid">
+    <div class="card"><img src="https://randomuser.me/api/portraits/men/32.jpg"><h3>Rahul Sharma</h3><p>Class 10 - 95%</p></div>
+    <div class="card"><img src="https://randomuser.me/api/portraits/women/45.jpg"><h3>Pooja Verma</h3><p>PCB - 93%</p></div>
+    <div class="card"><img src="https://randomuser.me/api/portraits/men/65.jpg"><h3>Amit Kumar</h3><p>PCM - 96%</p></div>
+    <div class="card"><img src="https://randomuser.me/api/portraits/women/22.jpg"><h3>Neha Singh</h3><p>Class 8 - 92%</p></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-title"><h2>Our Faculty</h2></div>
+  <div class="grid">
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/75.jpg">
+      <h3>Mr. Rajesh</h3>
+      <p>Maths Teacher</p>
+      <a class="btn" onclick="toggle('f1')">Learn More</a>
+      <div id="f1" class="hidden">Experience: 10 Years | Specialization: Algebra & Calculus</div>
+    </div>
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/women/68.jpg">
+      <h3>Ms. Sunita</h3>
+      <p>Chemistry Teacher</p>
+      <a class="btn" onclick="toggle('f2')">Learn More</a>
+      <div id="f2" class="hidden">Experience: 8 Years | Organic Chemistry Expert</div>
+    </div>
+    <div class="card">
+      <img src="https://randomuser.me/api/portraits/men/41.jpg">
+      <h3>Mr. Ankit</h3>
+      <p>Physics Teacher</p>
+      <a class="btn" onclick="toggle('f3')">Learn More</a>
+      <div id="f3" class="hidden">Experience: 7 Years | Mechanics & Optics</div>
+    </div>
+  </div>
+</section>
+
+<div style="text-align:center;margin:40px 0;">
+  <a href="https://www.google.com/maps/search/?api=1&query=Hindu+College+of+Management+Sonipat" class="btn" target="_blank">📍 View on Google Maps</a>
+</div>
+
+<footer>
+  <p>Himanshu Coaching Center, Hindu College Area</p>
+  <p>Call / WhatsApp: 7015084928</p>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/917015084928" class="float-whatsapp" target="_blank">💬</a>
+
+<!-- Sticky Call Button -->
+<a href="tel:7015084928" class="sticky-call">📞 Call</a>
+
+<!-- Embedded Google Map -->
+<section class="container">
+  <div class="section-title"><h2>Find Us</h2></div>
+  <iframe src="https://www.google.com/maps?q=Hindu%20College%20of%20Management%20Sonipat&output=embed" width="100%" height="300" style="border:0;border-radius:16px;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<!-- Enquiry Form -->
+<section class="container">
+  <div class="section-title"><h2>Enquiry Form</h2></div>
+  <form class="enquiry-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <select>
+      <option>Class 8</option>
+      <option>Class 10</option>
+      <option>PCM</option>
+      <option>PCB</option>
+    </select>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit" class="btn">Submit</button>
+  </form>
+</section>
+
+</body>
+
+<script>
+  function toggle(id) {
+    const el = document.getElementById(id);
+    el.style.display = el.style.display === 'block' ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>
